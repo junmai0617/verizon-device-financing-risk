@@ -1,0 +1,9 @@
+# Course data is licensed for class use only and is not published here
+data/
+*.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.idea/
+.DS_Store
