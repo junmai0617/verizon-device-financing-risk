@@ -9,8 +9,7 @@ A credit-risk review of Verizon's in-store device-financing program, based on 30
 
 | Finding | Number |
 |---|---|
-| Holdout AUC: credit score / internal risk score / **my model** | 0.564 / 0.586 / **0.617** |
-| Gain over the internal score (bootstrap 95% range) | **+0.031** (+0.025 to +0.037) |
+| Customer groups where my model ranks risk better than Verizon's internal score | **23 of 24** |
 | Break-even default probability | **41.7%** |
 | Predicted default: approved / counteroffered / denied applicants | 10.1% / 14.9% / 20.6% |
 | Extra profit per 1M applications under the new policy | **+$22.8M (+19%)** |
@@ -23,8 +22,6 @@ A credit-risk review of Verizon's in-store device-financing program, based on 30
 ## Slides
 
 ![Defaults rose because of the economy](docs/images/slide03.png)
-
-![Model performance](docs/images/slide06.png)
 
 ![Break-even analysis](docs/images/slide08.png)
 
